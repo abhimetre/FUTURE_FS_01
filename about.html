@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Nav — About</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/nav.js"></script>
+</head>
+<body>
+  <div id="site-nav-placeholder"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>About This Demo</h1>
+      <p>Same navigation bar appears here too, thanks to a shared partial.</p>
+    </div>
+  </header>
+
+  <main class="content container">
+    <section class="card">
+      <h2>What’s Inside</h2>
+      <p>
+        This page exists to prove the navigation is reusable.
+        Click the links above to navigate between pages.
+      </p>
+      <p>
+        Try resizing your browser to see the responsive hamburger menu.
+        Scroll a bit to see the navbar background and shadow appear.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> MyBrand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Nav — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/nav.js"></script>
+</head>
+<body>
+  <!-- The navigation bar will be injected here on every page -->
+  <div id="site-nav-placeholder"></div>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Interactive Navigation Demo</h1>
+      <p>Scroll to see the navbar style change. Hover over menu items too.</p>
+      <a class="btn" href="about.html">Go to About</a>
+    </div>
+  </header>
+
+  <main class="content container">
+    <section id="features" class="card">
+      <h2>Features</h2>
+      <ul>
+        <li>Fixed at the top and visible on all pages</li>
+        <li>Changes background and adds shadow on scroll</li>
+        <li>Hover styles for each menu item</li>
+        <li>Responsive menu with a hamburger toggle on mobile</li>
+        <li>Active link highlighting across pages</li>
+      </ul>
+    </section>
+
+    <section class="spacer card">
+      <h2>Keep Scrolling</h2>
+      <p>This tall section is here so you can see the scroll effect clearly.</p>
+      <div class="tall"></div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>This is just demo text. Replace with your real content.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> MyBrand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Just to keep the footer year current
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
